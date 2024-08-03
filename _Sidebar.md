@@ -5,7 +5,7 @@
 - [07월 30일 (화)](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/07%EC%9B%94-30%EC%9D%BC-(%ED%99%94)-%ED%9A%8C%EC%9D%98)
 - [07월 31일 (수)](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/07%EC%9B%94-31%EC%9D%BC-(%EC%88%98)-%ED%9A%8C%EC%9D%98)
 - [08월 01일 (목)](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/08%EC%9B%94-01%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98)
-- [08월 02일 (금)]()
+- [08월 02일 (금)](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/08%EC%9B%94-02%EC%9D%BC-(%EA%B8%88)-%ED%9A%8C%EC%9D%98)
 
 <br/>
 
