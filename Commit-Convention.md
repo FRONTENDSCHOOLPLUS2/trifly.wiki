@@ -1,4 +1,4 @@
-## settings.json 내부에 추가
+### settings.json 내부에 추가
 
 ```
   "gitmoji.addCustomEmoji": [
