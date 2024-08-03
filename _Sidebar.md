@@ -14,4 +14,4 @@
 <br/>
 
 ## 기타
-- [코드 컨벤션](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/Commit-Convention)
+- [Commit Convention](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/Commit-Convention)
