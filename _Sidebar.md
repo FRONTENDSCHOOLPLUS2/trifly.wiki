@@ -1,5 +1,5 @@
 # 회의록
-- [07월 25일 목]
+- [[07월 25일 목]](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/1%ED%9A%8C%EC%B0%A8-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
 - [07월 26일 금]
 - [07월 29일 월]
 - [07월 30일 화]
