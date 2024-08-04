@@ -15,3 +15,4 @@
 
 ## 기타
 - [Commit Convention](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/Commit-Convention)
+- [도메인 지식](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A7%80%EC%8B%9D)
