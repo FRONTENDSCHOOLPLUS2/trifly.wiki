@@ -14,5 +14,6 @@
 <br/>
 
 ## 기타
+- [역할 분담](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
 - [Commit Convention](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/Commit-Convention)
 - [도메인 지식](https://github.com/FRONTENDSCHOOLPLUS2/TriFly/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A7%80%EC%8B%9D)
