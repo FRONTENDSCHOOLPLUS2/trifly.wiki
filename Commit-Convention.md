@@ -15,6 +15,10 @@
       "description": "[done] 기능 및 코드 완료"
     },
     {
+      "emoji": "🔒 type:",
+      "description": "[type] 타입 설정"
+    },
+    {
       "emoji": "🐛 fix:",
       "description": "[fix] 버그 수정"
     },
@@ -80,7 +84,7 @@
     },
     {
       "emoji": "🔊 test:",
-      "description": "[test] 로그 테스트"
+      "description": "[test] 테스트"
     },
     {
       "emoji": "🔇 logs:",
