@@ -4,15 +4,15 @@
   "gitmoji.addCustomEmoji": [
     {
       "emoji": "✨ [FE] feat:",
-      "description": "[new features] 기능 및 코드 추가"
+      "description": "[new features] 기능 및 코드 생성"
     },
     {
       "emoji": "🚧 [FE] cont:",
-      "description": "[cont] 기능 및 코드 수정 중"
+      "description": "[cont] 기능 및 코드 작업 중"
     },
     {
       "emoji": "✅ [FE] update:",
-      "description": "[update] 기능 및 코드 수정 완료"
+      "description": "[update] 기능 및 코드 완료"
     },
     {
       "emoji": "🐛 [FE] fix:",
@@ -21,10 +21,6 @@
     {
       "emoji": "💄 [FE] style:",
       "description": "[style] 디자인 수정"
-    },
-    {
-      "emoji": "📱 [FE] responsive:",
-      "description": "[responsive] 반응형 디자인 작업"
     },
     {
       "emoji": "♻️ [FE] refactor:",
@@ -66,10 +62,13 @@
       "emoji": "➕ [FE] add:",
       "description": "[add] 파일 추가"
     },
-
     {
       "emoji": "➖ [FE] remove:",
       "description": "[remove] 파일 제거"
+    },
+    {
+      "emoji": "✍🏻 [FE] edit:",
+      "description": "[edit] 파일 이름 변경"
     },
     {
       "emoji": "✏️ [FE] typos:",
@@ -80,8 +79,8 @@
       "description": "[performance] 성능 향상"
     },
     {
-      "emoji": "🔊 [FE] logs:",
-      "description": "[logs] 로그 추가나 업데이트"
+      "emoji": "🔊 [FE] test:",
+      "description": "[test] 로그 테스트"
     },
     {
       "emoji": "🔇 [FE] logs:",
