@@ -11,8 +11,8 @@
       "description": "[cont] 기능 및 코드 작업 중"
     },
     {
-      "emoji": "✅ update:",
-      "description": "[update] 기능 및 코드 완료"
+      "emoji": "✅ done:",
+      "description": "[done] 기능 및 코드 완료"
     },
     {
       "emoji": "🐛 fix:",
