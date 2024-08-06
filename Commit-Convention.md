@@ -1,7 +1,7 @@
 ### settings.json 내부에 추가
 
 ```
-    "gitmoji.addCustomEmoji": [
+"gitmoji.addCustomEmoji": [
     {
       "emoji": "✨ feat:",
       "description": "[new features] 기능 및 코드 생성"
