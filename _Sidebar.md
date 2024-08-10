@@ -16,6 +16,7 @@
 ## 개발일지
 - 진욱
   - [개발 1일차](https://velog.io/@39busy/TriFly-day1)
+  - [개발 2일차]()
 <br/>
 
 - 소정
